@@ -1,0 +1,2 @@
+# A-neural-network-predicting-catalytic-sites-in-an-amino-acid-sequence
+This repository contains the work related to my bachelor's thesis. It contains the files that make up the pipeline, starting with downloading proteins data from the [Uniprot database](https://www.uniprot.org/), through data preprocessing, including preparing the data in tabular form, normalization, examining correlations, and data balancing.
